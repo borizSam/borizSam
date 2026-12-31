@@ -93,7 +93,7 @@ eterm##$: kubectl get deployments -n proyectos
 &nbsp;
 
 <!-- RECENT:START -->
-- `2026-12-28` [quarto-bedrock](https://github.com/borizSam/quarto-bedrock) · JavaScript
+- `2026-12-30` [quarto-bedrock](https://github.com/borizSam/quarto-bedrock) · JavaScript
 - `2026-12-26` [repolocal](https://github.com/borizSam/repolocal) · Go
 - `2026-11-23` [borizSam.github.io](https://github.com/borizSam/borizSam.github.io) · JavaScript
 - `2026-11-15` [astro-care](https://github.com/borizSam/astro-care) · TypeScript
